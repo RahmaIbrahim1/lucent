@@ -1,0 +1,74 @@
+:root {
+  /* Scale: 1 design px */
+  --u: min(100vw / 1440, 100svh / 760);
+
+  /* Colours */
+  --bg: #fafafa;
+  --ink: #1f2022;
+  --muted: #a4a4a4;
+  --number: #b2b2b2;
+  --blue: #61a6f6;
+  --white: #ffffff;
+  --line: #d9d9d9;
+  --hud: #d8fdff;
+  --hud-glow: #5fd3ff;
+  --glow-core: #d9ffff;
+  --cursor-fill: rgba(140, 140, 140, 0.6);
+  --cursor-edge: rgba(255, 255, 255, 0.7);
+  --glow-soft: rgba(97, 166, 246, 0.35);
+
+  /* Type */
+  --font: "Instrument Sans", system-ui, sans-serif;
+  --stretch-text: 91%;
+  --stretch-display: 90%;
+
+  --display-size: calc(72 * var(--u));
+  --display-lh: 0.9;
+  --text-size: calc(18 * var(--u));
+  --text-lh: calc(21 * var(--u));
+  --nav-size: calc(16 * var(--u));
+  --nav-lh: calc(19 * var(--u));
+  --card-title-size: calc(24 * var(--u));
+  --card-title-lh: calc(29 * var(--u));
+  --small-size: calc(14 * var(--u));
+  --small-lh: calc(17 * var(--u));
+
+  /* Spacing */
+  --edge: calc(40 * var(--u));
+  --header-h: calc(80 * var(--u));
+
+  /* Radii */
+  --r-pill: 99px;
+  --r-callout: calc(40 * var(--u));
+  --r-card-img: calc(20 * var(--u));
+  --r-card: calc(28 * var(--u));
+  --r-dot: calc(4 * var(--u));
+
+  /* Lens */
+  --lens-h: calc(480 * var(--u));
+  --lens-step: calc(170 * var(--u));
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --hover-dur: 200ms;
+  --card-dur: 300ms;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --u: min(100vw / 415, 100svh / 760);
+
+    --display-size: calc(40 * var(--u));
+    --text-size: calc(16 * var(--u));
+    --text-lh: calc(19 * var(--u));
+    --card-title-size: calc(20 * var(--u));
+    --card-title-lh: calc(24 * var(--u));
+
+    --edge: calc(20 * var(--u));
+    --header-h: calc(64 * var(--u));
+    --r-card: calc(24 * var(--u));
+
+    --lens-h: calc(280 * var(--u));
+    --lens-step: calc(78 * var(--u));
+  }
+}

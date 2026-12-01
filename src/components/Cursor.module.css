@@ -1,0 +1,27 @@
+.cursor {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cursor {
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 20;
+    width: calc(40 * var(--u));
+    height: calc(40 * var(--u));
+    border-radius: 50%;
+    background: var(--cursor-fill);
+    box-shadow: inset 0 0 0 1px var(--cursor-edge);
+    pointer-events: none;
+    opacity: 0;
+    transform: translate3d(50vw, 50vh, 0) translate(-50%, -50%);
+    transition: opacity 200ms linear;
+    will-change: transform;
+  }
+
+  .cursor[data-visible="true"] {
+    opacity: 1;
+  }
+}

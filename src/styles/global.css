@@ -1,0 +1,61 @@
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-stretch: var(--stretch-text);
+  font-weight: 400;
+  font-size: var(--text-size);
+  line-height: var(--text-lh);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+}
+
+img,
+svg,
+canvas {
+  display: block;
+}
+
+/* Everything the intro reveals starts hidden. */
+[data-reveal] {
+  opacity: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body,
+  a,
+  button,
+  [tabindex] {
+    cursor: none;
+  }
+}

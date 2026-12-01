@@ -1,0 +1,49 @@
+@property --spread {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
+.box {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  --spread: 0;
+}
+
+.layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  translate: calc(-50% + var(--i) * var(--lens-step) * var(--spread)) -50%;
+}
+
+.img {
+  display: block;
+  height: var(--lens-h);
+  width: auto;
+  max-width: none;
+}
+
+.dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  width: calc(28 * var(--u));
+  height: calc(28 * var(--u));
+  border-radius: 50%;
+  background: var(--glow-core);
+  box-shadow:
+    0 0 calc(6 * var(--u)) calc(2 * var(--u)) var(--blue),
+    0 0 calc(34 * var(--u)) calc(10 * var(--u)) var(--glow-soft);
+  opacity: 0;
+  transition: opacity var(--card-dur) var(--ease);
+}
+
+.dot[data-on="true"] {
+  opacity: 1;
+}
